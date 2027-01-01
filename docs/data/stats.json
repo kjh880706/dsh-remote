@@ -1,0 +1,142 @@
+{
+  "generatedAt": "2027-01-01T23:40:33.199Z",
+  "heartbeat": null,
+  "heartbeatError": "DSH_HB_STATS_KEY not set; skipping heartbeat stats (npm/repo data still refreshed)",
+  "npm": {
+    "package": "dsh-remote",
+    "checkedAt": "2027-01-01T23:40:32.725Z",
+    "latest": "2.9.1",
+    "lastWeek": 338988,
+    "lastMonth": 834922,
+    "daily": [
+      {
+        "day": "2026-12-02",
+        "downloads": 14186
+      },
+      {
+        "day": "2026-12-03",
+        "downloads": 33510
+      },
+      {
+        "day": "2026-12-04",
+        "downloads": 19218
+      },
+      {
+        "day": "2026-12-05",
+        "downloads": 10290
+      },
+      {
+        "day": "2026-12-06",
+        "downloads": 8637
+      },
+      {
+        "day": "2026-12-07",
+        "downloads": 12096
+      },
+      {
+        "day": "2026-12-08",
+        "downloads": 10498
+      },
+      {
+        "day": "2026-12-09",
+        "downloads": 17935
+      },
+      {
+        "day": "2026-12-10",
+        "downloads": 21328
+      },
+      {
+        "day": "2026-12-11",
+        "downloads": 12651
+      },
+      {
+        "day": "2026-12-12",
+        "downloads": 10068
+      },
+      {
+        "day": "2026-12-13",
+        "downloads": 14076
+      },
+      {
+        "day": "2026-12-14",
+        "downloads": 45249
+      },
+      {
+        "day": "2026-12-15",
+        "downloads": 31039
+      },
+      {
+        "day": "2026-12-16",
+        "downloads": 31163
+      },
+      {
+        "day": "2026-12-17",
+        "downloads": 41221
+      },
+      {
+        "day": "2026-12-18",
+        "downloads": 19516
+      },
+      {
+        "day": "2026-12-19",
+        "downloads": 12103
+      },
+      {
+        "day": "2026-12-20",
+        "downloads": 22448
+      },
+      {
+        "day": "2026-12-21",
+        "downloads": 15665
+      },
+      {
+        "day": "2026-12-22",
+        "downloads": 35566
+      },
+      {
+        "day": "2026-12-23",
+        "downloads": 14748
+      },
+      {
+        "day": "2026-12-24",
+        "downloads": 42723
+      },
+      {
+        "day": "2026-12-25",
+        "downloads": 29006
+      },
+      {
+        "day": "2026-12-26",
+        "downloads": 24207
+      },
+      {
+        "day": "2026-12-27",
+        "downloads": 32835
+      },
+      {
+        "day": "2026-12-28",
+        "downloads": 66602
+      },
+      {
+        "day": "2026-12-29",
+        "downloads": 66966
+      },
+      {
+        "day": "2026-12-30",
+        "downloads": 68822
+      },
+      {
+        "day": "2026-12-31",
+        "downloads": 50550
+      }
+    ],
+    "zeroDays": [],
+    "note": "npm daily counts have reporting gaps; zero-value days are flagged and are not real zero usage."
+  },
+  "repo": {
+    "stars": 511,
+    "forks": 94,
+    "openIssues": 4,
+    "pushedAt": "2027-01-01T19:49:08Z"
+  }
+}
